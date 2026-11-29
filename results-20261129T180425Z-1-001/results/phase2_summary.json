@@ -1,0 +1,12 @@
+{
+  "custom_cnn": {
+    "best_val_accuracy": 0.7495682239532471,
+    "best_val_loss": 0.5247176289558411,
+    "total_params": 457156
+  },
+  "mobilenetv2": {
+    "best_val_accuracy": 0.8065630197525024,
+    "best_val_loss": 0.6494676470756531,
+    "total_params": 2422468
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "project": "Driver Drowsiness Detection",
+  "best_model": "MobileNetV2",
+  "class_indices": {
+    "Closed": 0,
+    "Open": 1,
+    "no_yawn": 2,
+    "yawn": 3
+  },
+  "custom_cnn": {
+    "accuracy": 0.7012089810017271,
+    "precision": 0.7056666518358525,
+    "recall": 0.7012089810017271,
+    "f1_score": 0.7007170162096665,
+    "parameters": 457156
+  },
+  "mobilenetv2": {
+    "accuracy": 0.8825561312607945,
+    "precision": 0.8989128365580695,
+    "recall": 0.8825561312607945,
+    "f1_score": 0.8795745381517119,
+    "parameters": 2422468
+  },
+  "fatigue_detection": {
+    "accuracy_3_level": 0.8825561312607945,
+    "mapping": {
+      "Open": "Alert (0)",
+      "no_yawn": "Alert (0)",
+      "yawn": "Mild Fatigue (1)",
+      "Closed": "Severe Fatigue (2)"
+    }
+  },
+  "fatigue_progression": {
+    "simulation_frames": 150,
+    "frames_per_minute": 30,
+    "per_minute_avg": [
+      0.9333333333333333,
+      1.0333333333333334,
+      0.9666666666666667,
+      1.0,
+      0.6666666666666666
+    ],
+    "per_minute_dominant": [
+      "Mild Fatigue",
+      "Mild Fatigue",
+      "Mild Fatigue",
+      "Alert",
+      "Alert"
+    ]
+  }
+}

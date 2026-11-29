@@ -1,0 +1,13 @@
+# Model weights & raw dataset (kept safely in Google Drive)
+*.h5
+*.keras
+*.zip
+archive/
+eda_data/
+
+# Python & notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
